@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey folks, I'm SwiftRaven61 🌊
 
-<!--
-**SwiftRaven61/SwiftRaven61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · learning Swedish & Malay
 
-Here are some ideas to get you started:
+> Hi all! I'm a technical writer. Building with TypeScript. Into film photography and origami. Speaks Swedish, Croatian & a bit of English.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a computer engineering student. Curious developer, occasional writer. Based in Hyderabad, India.
+
+**What are you working on right now?**
+Around Hyderabad, India; Exploring side projects; Learning Java and R.
+
+**Any fun fact?**
+I name my servers after Greek gods.
+
+**What do you work with?**
+`R` · `JavaScript & Node.js` · `Dart` · `SQL & PostgreSQL` · `Go & PostgreSQL` · `Kotlin`.
